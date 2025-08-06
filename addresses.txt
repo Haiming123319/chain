@@ -1,7 +1,7 @@
 
-DRManager.sol：0xBE334a4f3e51FEbA9A1C73B92ecC8cd095C9d0aC
+contract_address1：0xBE334a4f3e51FEbA9A1C73B92ecC8cd095C9d0aC
 
-ContentVerification.sol: 0x5FbDB2315678afecb367f032d93F642f64180aa3
+contract_address2: 0x5FbDB2315678afecb367f032d93F642f64180aa3
 
 
 
